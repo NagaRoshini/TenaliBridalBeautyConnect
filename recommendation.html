@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBridalPackageRecommendation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            💄 Tenali Bridal Beauty Connect
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="salons.html">Salons</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="chatbot.html">AI Assistant</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="recommendation.html">SmartBridalPackageRecommendation</a></li>
+        </ul>
+
+    </nav>
+
+
+<section class="page-header">
+
+    <h1>🤖SmartBridalPackageRecommendation</h1>
+
+    <p>
+        Get personalized bridal package suggestions based on your wedding preferences.
+    </p>
+
+</section>
+
+<section class="booking-section">
+
+    <div class="booking-container">
+
+        <h2>Find Your Perfect Bridal Package</h2>
+
+        <div class="input-group">
+
+            <label>Wedding Style</label>
+
+            <select id="style">
+
+                <option>Traditional</option>
+
+                <option>Modern</option>
+
+                <option>Destination</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>Skin Type</label>
+
+            <select id="skin">
+
+                <option>Normal</option>
+
+                <option>Dry</option>
+
+                <option>Oily</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>Number of Events</label>
+
+            <select id="events">
+
+                <option value="1">1 Event</option>
+
+                <option value="2">2 Events</option>
+
+                <option value="3">3+ Events</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>Budget (₹)</label>
+
+            <input
+                type="number"
+                id="budget"
+                placeholder="Enter your budget">
+
+        </div>
+
+        <button
+            class="btn"
+            onclick="recommendPackage()">
+
+            Get AI Recommendation
+
+        </button>
+
+        <div
+            class="response-box"
+            id="result">
+
+            Your personalized recommendation will appear here...
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="js/recommendation.js"></script>
+
+</body>
+</html>

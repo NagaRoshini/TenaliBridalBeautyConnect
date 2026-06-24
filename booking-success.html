@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Successful</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <section class="success-section">
+
+        <div class="success-card">
+
+            <h1>
+                🎉 Booking Confirmed!
+            </h1>
+
+            <p>
+                Thank you for choosing
+                Tenali Bridal Beauty Connect.
+            </p>
+
+            <p>
+                Your bridal appointment request
+                has been submitted successfully.
+            </p>
+
+            <p>
+                Booking Reference:
+                <strong id="bookingRef"></strong>
+            </p>
+
+            <p>
+                Our salon partner will contact
+                you shortly.
+            </p>
+
+            <a href="index.html"
+               class="btn">
+
+               Back to Home
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <script>
+
+        const bookingStatus =
+            localStorage.getItem(
+                "bookingSuccess"
+            );
+
+        if (
+            bookingStatus !== "true"
+        ) {
+
+            window.location.href =
+            "booking.html";
+
+        }
+
+        document.getElementById(
+            "bookingRef"
+        ).innerText =
+        localStorage.getItem(
+            "bookingId"
+        );
+
+        localStorage.removeItem(
+            "bookingSuccess"
+        );
+
+    </script>
+
+</body>
+
+</html>

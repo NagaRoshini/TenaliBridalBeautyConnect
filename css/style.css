@@ -1,0 +1,629 @@
+/* ==========================
+   GLOBAL SETTINGS
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FFF8F0;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:white;
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.3rem;
+    font-weight:700;
+    color:#FF4F81;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#D4AF37;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+
+    min-height:85vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)
+    ),
+    url("../images/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    color:white;
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:white;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.btn{
+
+    display:inline-block;
+
+    background:#FF4F81;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+
+    background:#D4AF37;
+
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   PAGE HEADER
+========================== */
+
+.page-header{
+
+    min-height:400px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)
+    ),
+    url("../images/banner.png");
+
+    background-size:100% 100%;
+    background-repeat:no-repeat;
+    background-position:center;
+
+    color:white;
+
+    padding:40px;
+}
+
+.page-header h1{
+
+    color:white;
+
+    font-size:3rem;
+
+    text-shadow:2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.page-header p{
+
+    color:white;
+
+    font-size:1.2rem;
+
+    text-shadow:2px 2px 8px rgba(0,0,0,0.6);
+}
+/* ==========================
+   FEATURED SECTION
+========================== */
+
+.featured{
+
+    padding:80px 8%;
+}
+
+.featured h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    font-size:2.5rem;
+
+    color:#FF4F81;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+}
+
+.card img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+}
+
+.card h3{
+
+    padding:15px;
+
+    color:#FF4F81;
+}
+
+.card p{
+
+    padding:0 15px 10px;
+}
+
+.card .btn{
+
+    margin:15px;
+
+    display:block;
+
+    text-align:center;
+}
+
+/* ==========================
+   AI SECTION
+========================== */
+
+.ai-section{
+
+    background:#FFF0F5;
+
+    padding:80px 8%;
+
+    text-align:center;
+}
+
+.ai-section h2{
+
+    color:#FF4F81;
+
+    margin-bottom:20px;
+
+    font-size:2.5rem;
+}
+
+.ai-section p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:30px;
+}
+
+/* ==========================
+   BOOKING FORM
+========================== */
+
+.booking-section{
+
+    padding:80px 20px;
+}
+
+.booking-container{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.booking-container h2{
+
+    text-align:center;
+
+    color:#FF4F81;
+
+    margin-bottom:30px;
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:20px;
+}
+
+.input-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+}
+
+.input-group input,
+.input-group select{
+
+    padding:14px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    outline:none;
+
+    border-color:#FF4F81;
+}
+
+/* ==========================
+   CHATBOT
+========================== */
+
+.chatbot-section{
+
+    padding:80px 20px;
+}
+
+.chat-container{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    text-align:center;
+}
+
+.chat-container h2{
+
+    color:#FF4F81;
+
+    margin-bottom:25px;
+}
+
+.chat-container input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+}
+
+.response-box{
+
+    margin-top:25px;
+
+    padding:20px;
+
+    background:#FFF0F5;
+
+    border-left:5px solid #FF4F81;
+
+    border-radius:10px;
+
+    min-height:80px;
+
+    text-align:left;
+}
+
+/* ==========================
+   CONTACT PAGE
+========================== */
+
+.contact-section{
+
+    padding:80px 20px;
+}
+
+.contact-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+.contact-container h2{
+
+    color:#FF4F81;
+
+    margin-bottom:40px;
+}
+
+.contact-card{
+
+    background:white;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+.contact-card:hover{
+
+    transform:translateY(-5px);
+}
+
+.contact-card h3{
+
+    color:#D4AF37;
+
+    margin-bottom:10px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+}
+
+footer h3{
+
+    color:#D4AF37;
+
+    margin-bottom:15px;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:15px;
+    }
+
+    .nav-links{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+    }
+
+    .hero h1{
+
+        font-size:2.2rem;
+    }
+
+    .hero p{
+
+        font-size:1rem;
+    }
+
+    .page-header h1{
+
+        font-size:2rem;
+    }
+
+    .featured h2,
+    .ai-section h2{
+
+        font-size:2rem;
+    }
+
+    .booking-container,
+    .chat-container{
+
+        padding:25px;
+    }
+}
+/* ==========================
+   SUCCESS PAGE
+========================== */
+
+.success-section{
+
+    min-height:80vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+.success-card{
+
+    background:white;
+
+    max-width:650px;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 25px rgba(
+    0,0,0,0.1
+    );
+}
+
+.success-card h1{
+
+    color:#FF4F81;
+
+    margin-bottom:20px;
+}
+
+.success-card p{
+
+    margin-bottom:15px;
+
+    font-size:18px;
+}
+.response-box{
+
+    margin-top:25px;
+
+    padding:20px;
+
+    background:#FFF0F5;
+
+    border-left:5px solid #FF4F81;
+
+    border-radius:10px;
+
+    min-height:100px;
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    text-align:left;
+}
+.response-box h3{
+
+    color:#FF4F81;
+
+    margin-bottom:10px;
+}
+
+.response-box strong{
+
+    color:#D4AF37;
+}
